@@ -20,7 +20,7 @@ function ProfessionDescription({ icon: Icon, title }: { icon: React.ElementType;
             <div className="lg:max-w-2/3 mx-auto ">
                 <div className="flex flex-col items-center justify-center text-center py-8 pt-10">
                     <SectionHeading eyebrow="Extended Expert Team" title="A Multidisciplinary Advisory Bench"></SectionHeading>
-                    <p className="text-[#5B6478] px-30">
+                    <p className="text-[#5B6478] lg:px-30 px-12">
                         StratAlign Advisors is supported by a multidisciplinary team of professionals and strategic collaborators with diverse expertise across infrastructure advisory, planning, finance, architecture, project management, sustainability and technology-enabled monitoring.
                     </p>
                 </div>

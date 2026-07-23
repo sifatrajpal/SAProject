@@ -4,7 +4,7 @@ import PageHeader from "../Layout/PageHeader"
 import AboutSession from "../Sections/AboutSession"
 import OurServices from "../Sections/OurServices"
 import WhoWeAre from "../Sections/WhoWeAreSection"
-
+import { allServices } from "../../Data/services"
 export default function Services() {
   return (
     <div className="h-screen w-full">
@@ -13,7 +13,7 @@ export default function Services() {
         <PageHeader title={<>Our Serivces</>} breadcrumb="Services"></PageHeader>
       </div>
       <AboutSession></AboutSession>
-      <OurServices></OurServices>
+      <OurServices services={allServices} columns={15}></OurServices>
       <WhoWeAre></WhoWeAre>
       <Footer></Footer>
     </div>

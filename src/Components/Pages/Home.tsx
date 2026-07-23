@@ -1,16 +1,33 @@
 import Footer from "../Layout/Footer"
 import NavBar from "../Layout/NavBar"
-import PageHeader from "../Layout/PageHeader"
-
+import HomeHero from "../Sections/HomeHero"
+import OurServices from "../Sections/OurServices"
+import { allServices } from "../../Data/services"
+import AboutTeaser from "../Sections/AboutTeaser"
+import TrackRecord from "../Sections/TrackRecord"
+import ProcessSection from "../Sections/ProcessSection"
+import HomeContact from "../Sections/HomeContact"
 export const Home = () => {
-    return (
-            <div className="h-screen w-full">
-              <div className="bg-[#1f1f1ff0] h-2/3  ">
-                <NavBar></NavBar>
-                <PageHeader title={<>Our Serivces</>} breadcrumb="Project"></PageHeader>
-              </div>
-              <Footer></Footer>
-            </div>
-    ) 
-}
+  return (
+    <div className="w-full">
+      <div className="relative  lg:h-screen">
 
+        <div className="absolute inset-0 bg-[url(https://saprojects.in/assets/images/stratalign/hero-main.jpg)] bg-cover bg-center"></div>
+
+        <div className="absolute inset-0 bg-black/50"></div>
+
+
+        <div className="relative z-10">
+          <NavBar />
+          <HomeHero></HomeHero>
+        </div>
+      </div>
+        <OurServices services={allServices.slice(0, 4)}></OurServices>
+        <AboutTeaser></AboutTeaser>
+        <TrackRecord></TrackRecord>
+        <ProcessSection></ProcessSection>
+        <HomeContact></HomeContact>
+      <Footer />
+    </div>
+  )
+}

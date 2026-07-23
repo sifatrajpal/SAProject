@@ -3,9 +3,9 @@ import { Link } from "react-router-dom"
 
 export default function CommitmentSection(){
     return(
-        <div className="lg:w-full">
-            <div className="lg:max-w-4/5 mx-auto space-y-8 lg:flex  px-10 py-42" >
-                <div className="  px-20" >
+        <div className="lg:w-full ">
+            <div className="lg:max-w-4/5 mx-auto space-y-8 lg:flex   py-42 " >
+                <div className="  px-12" >
                     <SectionHeading eyebrow="Our Commitment ___" title="Handholding Support — From Land to Operations"></SectionHeading>
                     <p className="text-gray-500 mb-8">Your success is our mission. As trusted advisors, we walk with you from concept and land aggregation through approvals, execution and operations — turning strategy into on-ground outcomes.</p>
                     <button className="px-5 py-3 bg-black text-white my-5 hover:bg-[#E3572B] transition-colors duration-300 flex px-2">

@@ -4,7 +4,7 @@ import SectionHeading from "../UI/SectionHeading";
 
 export default function AboutIntro() {
   return (
-    <div className="flex flex-col md:flex-row gap-12 mx-8 px-12 py-16  md:mx-auto lg:mx-42  lg:pt-18   ">
+    <div className="flex flex-col md:flex-row gap-12 mx-8 pr-9 pl-4 py-16  md:mx-auto lg:mx-42  lg:pt-18   ">
         <div className="  ">
             <IconCard
             title="Our Mission"
@@ -19,7 +19,7 @@ export default function AboutIntro() {
             layout="icon-first"
             />
         </div>
-        <div className="md:w-2/3 space-y-7">
+        <div className=" space-y-7">
             <SectionHeading eyebrow="ABOUT US ___" title="Strategy. Infrastructure. Transformation." />
             <p className="text-gray-500 mt-6">
             Your success is our mission. As business advisors, we offer expert guidance, unlocking your potential for growth and profitability
