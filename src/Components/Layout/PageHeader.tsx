@@ -8,9 +8,9 @@ export default function PageHeader({ title, breadcrumb }: { title: React.ReactNo
         {title}
         <div className="text-lg font-semibold pb-1 mt-4">
           <div className="inline-block border-b border-white pb-1">
-            <Link to="/" className="hover:underline">Home</Link> / <span className="font-semibold">{breadcrumb}</span>
+            <Link to="/" className="">Home</Link> / <span className="font-semibold">{breadcrumb}</span>
           </div>
-        </div>
+        </div>  
       </div>
     </div>
   );
