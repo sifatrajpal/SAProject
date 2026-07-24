@@ -14,7 +14,7 @@ export default function AboutTeaser() {
       <div className="lg:max-w-5/6 mx-auto lg:flex lg:gap-16 lg:items-center">
         <div className="lg:w-1/2">
           <img
-            src="https://saprojects.in/assets/images/home-one/about/about-1.jpg"
+            src="	https://saprojects.in/assets/images/stratalign/about-main.jpg"
             alt="Team reviewing infrastructure plans"
             className="w-full h-64 lg:h-full object-cover"
           />

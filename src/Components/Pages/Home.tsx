@@ -7,7 +7,14 @@ import AboutTeaser from "../Sections/AboutTeaser"
 import TrackRecord from "../Sections/TrackRecord"
 import ProcessSection from "../Sections/ProcessSection"
 import HomeContact from "../Sections/HomeContact"
+import OurClient from "../Sections/OurClient"
+import TeamSection from "../Sections/TeamSection"
 export const Home = () => {
+
+
+
+
+
   return (
     <div className="w-full">
       <div className="relative  lg:h-screen">
@@ -25,8 +32,11 @@ export const Home = () => {
         <OurServices services={allServices.slice(0, 4)}></OurServices>
         <AboutTeaser></AboutTeaser>
         <TrackRecord></TrackRecord>
-        <ProcessSection></ProcessSection>
+        <ProcessSection></ProcessSection> 
+        <OurClient></OurClient>
+        <TeamSection></TeamSection>
         <HomeContact></HomeContact>
+
       <Footer />
     </div>
   )
