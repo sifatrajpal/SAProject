@@ -11,7 +11,7 @@ type BlogType = {
 export default function BlogContent({eyebrow, readTime, authorName, title, description, link}: BlogType){
     return(
         <div className="space-y-3">   
-            <h4 className="text-sm text-yellow-500 font-semibold">{eyebrow}</h4>
+            <h4 className="text-sm text-yellow-500 font-semibold  ">{eyebrow}</h4>
             <div className="flex  justify-center space-x-3   "> 
                 <p className="text-[#797E88]">{authorName} </p>
                 <p>|</p>

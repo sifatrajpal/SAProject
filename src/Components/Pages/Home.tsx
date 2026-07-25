@@ -9,6 +9,7 @@ import ProcessSection from "../Sections/ProcessSection"
 import HomeContact from "../Sections/HomeContact"
 import OurClient from "../Sections/OurClient"
 import TeamSection from "../Sections/TeamSection"
+import ReadOurBlog from "../Sections/ReadOurBlog"
 export const Home = () => {
 
 
@@ -36,8 +37,8 @@ export const Home = () => {
         <OurClient></OurClient>
         <TeamSection></TeamSection>
         <HomeContact></HomeContact>
-
-      <Footer />
+        <ReadOurBlog></ReadOurBlog>
+        <Footer />
     </div>
   )
 }
