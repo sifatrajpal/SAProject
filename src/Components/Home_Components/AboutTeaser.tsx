@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { CheckCircle } from "lucide-react";
-import SectionHeading from "../UI/SectionHeading";
+import SectionHeading from "../../UI/SectionHeading";
 
 export default function AboutTeaser() {
   const checklist = [

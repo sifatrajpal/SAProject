@@ -1,5 +1,5 @@
 
-import TeamMemberCard from "../UI/TeamMemberCard"
+import TeamMemberCard from "../../UI/TeamMemberCard"
 
 export default function TeamSection(){
     return(

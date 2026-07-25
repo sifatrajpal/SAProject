@@ -1,4 +1,4 @@
-import BlogContent from "../UI/BlogContent";
+import BlogContent from "../../UI/BlogContent";
 import { Link } from "react-router-dom";
 export default function BlogGridSection(){
     return(

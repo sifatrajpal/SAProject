@@ -1,4 +1,4 @@
-import SectionHeading from "../UI/SectionHeading"
+import SectionHeading from "../../UI/SectionHeading"
 import { Link } from "react-router-dom"
 export default function WhoWeAre(){
     return(

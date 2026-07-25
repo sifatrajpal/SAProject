@@ -1,9 +1,9 @@
 import NavBar from "../Layout/NavBar";
-import FeaturesSection from "../Sections/FeaturesSection";
+import FeaturesSection from "../Components/About_Components/FeaturesSection";
 import PageHeader from "../Layout/PageHeader";
-import AboutIntro from "../Sections/AboutIntro";
-import CommitmentSection from "../Sections/CommitmentSection";
-import TeamSection from "../Sections/TeamSection";
+import AboutIntro from "../Components/About_Components/AboutIntro";
+import CommitmentSection from "../Components/About_Components/CommitmentSection";
+import TeamSection from "../Components/About_Components/TeamSection";
 import Footer from "../Layout/Footer";
 
 export default function About() {

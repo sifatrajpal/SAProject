@@ -1,20 +1,20 @@
 import './App.css'
 import { lazy, Suspense } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import PageLoader from './Components/UI/PageLoader';
+import PageLoader from './UI/PageLoader';
 
 // Home is a named export, so we map it to `default` for lazy() to work
 const Home = lazy(() =>
-  import('./Components/Pages/Home').then((module) => ({ default: module.Home }))
+  import('./Pages/Home').then((module) => ({ default: module.Home }))
 );
 
 
-const About = lazy(() => import('./Components/Pages/about'));
-const Services = lazy(() => import('./Components/Pages/services'));
-const Project = lazy(() => import('./Components/Pages/project'));
-const Blog = lazy(() => import('./Components/Pages/blog'));
-const Team = lazy(() => import('./Components/Pages/team'));
-const Contact = lazy(() => import('./Components/Pages/contact'));
+const About = lazy(() => import('./Pages/about'));
+const Services = lazy(() => import('./Pages/services'));
+const Project = lazy(() => import('./Pages/project'));
+const Blog = lazy(() => import('./Pages/blog'));
+const Team = lazy(() => import('./Pages/team'));
+const Contact = lazy(() => import('./Pages/contact'));
 
 function App() {
   return (

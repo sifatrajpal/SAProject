@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import SectionHeading from "../UI/SectionHeading";
-import BlogContent from "../UI/BlogContent";
+import SectionHeading from "../../UI/SectionHeading";
+import BlogContent from "../../UI/BlogContent";
 
 
 export default function ReadOurBlog(){

@@ -1,7 +1,7 @@
 import Footer from "../Layout/Footer"
 import NavBar from "../Layout/NavBar"
 import PageHeader from "../Layout/PageHeader"
-import BlogGridSection from "../Sections/BlogGridSection"
+import BlogGridSection from "../Components/Blog_Components/BlogGridSection"
 export default function Blog() {
   return (
     <div className="w-full h-screen"> 

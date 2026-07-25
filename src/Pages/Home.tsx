@@ -1,15 +1,16 @@
 import Footer from "../Layout/Footer"
 import NavBar from "../Layout/NavBar"
-import HomeHero from "../Sections/HomeHero"
-import OurServices from "../Sections/OurServices"
-import { allServices } from "../../Data/services"
-import AboutTeaser from "../Sections/AboutTeaser"
-import TrackRecord from "../Sections/TrackRecord"
-import ProcessSection from "../Sections/ProcessSection"
-import HomeContact from "../Sections/HomeContact"
-import OurClient from "../Sections/OurClient"
-import TeamSection from "../Sections/TeamSection"
-import ReadOurBlog from "../Sections/ReadOurBlog"
+import HomeHero from "../Components/HomeHero"
+import OurServices from "../Components/Home_Components/OurServices"
+import { allServices } from "../Data/services"
+import AboutTeaser from "../Components/Home_Components/AboutTeaser"
+import TrackRecord from "../Components/Home_Components/TrackRecord"
+import ProcessSection from "../Components/Home_Components/ProcessSection"
+import HomeContact from "../Components/Home_Components/HomeContact"
+import OurClient from "../Components/Home_Components/OurClient"
+import TeamSection from "../Components/About_Components/TeamSection"
+import ReadOurBlog from "../Components/Home_Components/ReadOurBlog"
+
 export const Home = () => {
 
 

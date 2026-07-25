@@ -1,5 +1,5 @@
-import SectionHeading from "../UI/SectionHeading";
-import IconCard from "../UI/IconCard";
+import SectionHeading from "../../UI/SectionHeading";
+import IconCard from "../../UI/IconCard";
 import { Link } from "react-router-dom";
 
 export default function AboutSession() {

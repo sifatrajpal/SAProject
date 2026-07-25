@@ -1,7 +1,7 @@
 import Footer from "../Layout/Footer"
 import NavBar from "../Layout/NavBar"
 import PageHeader from "../Layout/PageHeader"
-import ProjectSection from "../Sections/ProjectSection"
+import ProjectSection from "../Components/Projects_Components/ProjectSection"
 
 export default function Project() {
   return (

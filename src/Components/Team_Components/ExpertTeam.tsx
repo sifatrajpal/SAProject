@@ -1,4 +1,4 @@
-import SectionHeading from "../UI/SectionHeading";
+import SectionHeading from "../../UI/SectionHeading";
 import { Building2 } from "lucide-react";
 export default function ExpertTeam(){
 
