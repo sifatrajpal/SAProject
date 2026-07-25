@@ -1,7 +1,7 @@
 import './App.css'
 import { lazy, Suspense } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import PageLoader from './UI/PageLoader';
+import PageLoader from './Shared/UI/PageLoader';
 
 // Home is a named export, so we map it to `default` for lazy() to work
 const Home = lazy(() =>

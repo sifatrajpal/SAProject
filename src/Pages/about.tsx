@@ -1,10 +1,10 @@
-import NavBar from "../Layout/NavBar";
-import FeaturesSection from "../Components/About_Components/FeaturesSection";
-import PageHeader from "../Layout/PageHeader";
-import AboutIntro from "../Components/About_Components/AboutIntro";
-import CommitmentSection from "../Components/About_Components/CommitmentSection";
-import TeamSection from "../Components/About_Components/TeamSection";
-import Footer from "../Layout/Footer";
+import NavBar from "../Shared/Layout/NavBar";
+import FeaturesSection from "../Components/About/FeaturesSection";
+import PageHeader from "../Shared/Layout/PageHeader";
+import AboutIntro from "../Components/About/AboutIntro";
+import CommitmentSection from "../Components/About/CommitmentSection";
+import TeamSection from "../Components/About/TeamSection";
+import Footer from "../Shared/Layout/Footer";
 
 export default function About() {
   return (

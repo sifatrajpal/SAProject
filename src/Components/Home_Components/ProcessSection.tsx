@@ -1,4 +1,4 @@
-import SectionHeading from "../../UI/SectionHeading";
+import SectionHeading from "../../Shared/UI/SectionHeading";
 
 type Step = { number: string; title: string };
 

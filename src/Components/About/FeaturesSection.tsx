@@ -1,6 +1,6 @@
 
-import SectionHeading from "../../UI/SectionHeading"
-import IconCard from "../../UI/IconCard"
+import SectionHeading from "../../Shared/UI/SectionHeading"
+import IconCard from "../../Shared/UI/IconCard"
 
 export default function FeaturesSection(){
     return (

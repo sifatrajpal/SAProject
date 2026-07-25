@@ -1,11 +1,11 @@
-import NavBar from "../Layout/NavBar"
-import Footer from "../Layout/Footer"
-import PageHeader from "../Layout/PageHeader"
-import AboutSession from "../Components/Services_Components/AboutSession"
+import NavBar from "../Shared/Layout/NavBar"
+import Footer from "../Shared/Layout/Footer"
+import PageHeader from "../Shared/Layout/PageHeader"
+import AboutSession from "../Components/Services/AboutSession"
 
-import OurServices from "../Components/Home_Components/OurServices"
-import WhoWeAre from "../Components/Services_Components/WhoWeAreSection"
-import { allServices } from "../Data/services"
+import OurServices from "../Components/Home/OurServices"
+import WhoWeAre from "../Components/Services/WhoWeAreSection"
+import { allServices } from "../Shared/Data/services"
 export default function Services() {
   return (
     <div className="h-screen w-full">

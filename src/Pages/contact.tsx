@@ -1,8 +1,8 @@
-import Footer from "../Layout/Footer"
-import NavBar from "../Layout/NavBar"
-import PageHeader from "../Layout/PageHeader"
-import OurContact from "../Components/Contact_Components/OurContact"
-import ContactSection from "../Components/Contact_Components/ContactSection"
+import Footer from "../Shared/Layout/Footer"
+import NavBar from "../Shared/Layout/NavBar"
+import PageHeader from "../Shared/Layout/PageHeader"
+import OurContact from "../Components/Contact/OurContact"
+import ContactSection from "../Components/Contact/ContactSection"
 
 export default function Contact() {
   return (

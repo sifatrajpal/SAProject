@@ -1,8 +1,8 @@
-import Footer from "../Layout/Footer"
-import NavBar from "../Layout/NavBar"
-import PageHeader from "../Layout/PageHeader"
-import ExpertTeam from "../Components/Team_Components/ExpertTeam"
-import TeamSection from "../Components/About_Components/TeamSection"
+import Footer from "../Shared/Layout/Footer"
+import NavBar from "../Shared/Layout/NavBar"
+import PageHeader from "../Shared/Layout/PageHeader"
+import ExpertTeam from "../Components/Team/ExpertTeam"
+import TeamSection from "../Components/About/TeamSection"
 
 export default function Team() {
   return (

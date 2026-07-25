@@ -1,7 +1,7 @@
-import Footer from "../Layout/Footer"
-import NavBar from "../Layout/NavBar"
-import PageHeader from "../Layout/PageHeader"
-import BlogGridSection from "../Components/Blog_Components/BlogGridSection"
+import Footer from "../Shared/Layout/Footer"
+import NavBar from "../Shared/Layout/NavBar"
+import PageHeader from "../Shared/Layout/PageHeader"
+import BlogGridSection from "../Components/Blog/BlogGridSection"
 export default function Blog() {
   return (
     <div className="w-full h-screen"> 

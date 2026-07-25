@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import IconCard from "../../UI/IconCard";
-import SectionHeading from "../../UI/SectionHeading";
+import IconCard from "../../Shared/UI/IconCard";
+import SectionHeading from "../../Shared/UI/SectionHeading";
 
 export default function AboutIntro() {
   return (
